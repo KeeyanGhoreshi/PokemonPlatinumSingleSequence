@@ -2348,8 +2348,14 @@ a = {
 {'d', 1},
 {'use_move', 1},
 {'w', 180},
-{'press_b', 4}, -- done fighting trainer
+{'press_a', 1}, -- done fighting trainer (A only: B toggles bike gear)
 {'uf', 360}, -- finish going down route
+{'press_a', 1},
+{'uf', 360},
+{'press_a', 1},
+{'uf', 360},
+{'press_a', 1},
+{'uf', 359}, -- one frame shorter so the 60fps delta stays even
 {'w', 60},
 {'r', 7},
 {'d', 16},
