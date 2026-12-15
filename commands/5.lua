@@ -1337,9 +1337,12 @@ a = {
 
     {'custom1', 1552}, -- //03-AfterTrainingHaunter
 
-    {'w', 120}, -- go pick up haunter from the daycare at level 53
+    {'w', 120}, -- slight wait
+    {'y', 30}, -- dismount from bike BEFORE bag management to avoid accidental gear changes when exiting menus
+
     {'save', '06-AfterTrainingHaunter'},
 
+{'w', 120}, -- go pick up haunter from the daycare at level 53
 {'x', 15}, -- handle item menu due to replacement of pastoria battle sequence (sticky barb is in the wrong place)
 {'w', 60},
 {'d', 1},
@@ -1401,8 +1404,7 @@ a = {
 {'press_a', 1},
 {'w', 120},
 {'press_b', 10},
-
-    {'y', 30},
+-- remove the bike dismount y press from here due to the 10 b presses causing gear shifts
     {'d', 7},
     {'l', 5},
     {'u', 2},
