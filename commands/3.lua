@@ -2510,7 +2510,7 @@ a = {
 {'d', 2},
 {'r', 4},
 {'u', 4},
-{'w', 24000}, -- wait a couple minutes for glasses boy to notice us >.< 
+{'w', 48000}, -- wait a couple minutes for glasses boy to notice us >.< 
 {'press_b', 2},
 {'w', 1080}, -- battle begins
 {'press_a', 1},
